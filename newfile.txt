@@ -1,2 +1,5 @@
 Hello world !
 Nouvelle ligne ici
+
+Sur la branche test2
+Actuellement en train de modifier le fichier
