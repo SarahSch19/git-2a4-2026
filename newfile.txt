@@ -1,4 +1,5 @@
 Hello world !
-Nouvelle ligne icigit
+Nouvelle ligne
 
 Sur la branche test2
+Actuellement en train de modifier le fichier
