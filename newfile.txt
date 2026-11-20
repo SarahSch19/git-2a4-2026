@@ -3,3 +3,6 @@ Nouvelle ligne ici
 
 Sur la branche test2
 Actuellement en train de modifier le fichier
+
+Je me suis déplacée à un ancien commit
+J'ai bougé mon head
